@@ -19,6 +19,12 @@ GZFLS AP&AL · President, EBC (EcoBioChem Alliance).
 | 02 | **EBC 生化社** | PBR 课程十大王牌社团，理论 + 实验，鲁米诺、DNA、肥皂、靛蓝染 | <https://kettyhu.github.io/SciPop/ebc/> |
 | 03 | **ANSAPRA** | 给高中生用的自然科学论文阅读工具，左边原文、右边逐段解读 | <https://kettyhu.github.io/ANSAPRA/> |
 
+## 2026 招新海报 · Recruitment poster
+
+五页版：原招新页 + SciPop + EBC + ANSAPRA + 三项目总览。1080 × 1920，蓝色拼贴风格，可直接在 Canva 继续改。
+
+- 在 Canva 打开或编辑：<https://www.canva.cn/design/DAHVwAOZSws/cAlHL2-ZkxgSTVyPT99HMA/edit>
+
 ## 仓库 · Repositories
 
 - [SciPop](https://github.com/KettyHu/SciPop) — 科学类社媒创作的技能与命令行工具
