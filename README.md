@@ -9,7 +9,7 @@
 广州外国语学校 AP&AL · EBC 生化社（EcoBioChem Alliance）社长。  
 GZFLS AP&AL · President, EBC (EcoBioChem Alliance).
 
-把科学课上真实发生的事，整理成可以发出去的内容。三个页面，一条线：社团做内容，SciPop 管流程，ANSAPRA 管读论文。
+把科学课上真实发生的事，整理成可以发出去的内容：在EBC社团做生化科普内容，SciPop 一键发布到社媒做宣传，ANSAPRA 协助读科学论文。
 
 ## 三个项目页 · Three pages
 
@@ -19,11 +19,6 @@ GZFLS AP&AL · President, EBC (EcoBioChem Alliance).
 | 02 | **EBC 生化社** | PBR 课程十大王牌社团，理论 + 实验，鲁米诺、DNA、肥皂、靛蓝染 | <https://kettyhu.github.io/SciPop/ebc/> |
 | 03 | **ANSAPRA** | 给高中生用的自然科学论文阅读工具，左边原文、右边逐段解读 | <https://kettyhu.github.io/ANSAPRA/> |
 
-## 2026 招新海报 · Recruitment poster
-
-五页版：封面 + SciPop + EBC + ANSAPRA + 三项目总览。1080 × 1920，蓝色拼贴风格。项目页的标题、正文、步骤卡、二维码都是 Canva 原生文本和形状，可以直接改字、换色、单独移动。
-
-- 在 Canva 打开或编辑：<https://www.canva.cn/design/DAHcYXNc55k/2yCyeUsmuIGaMZKuJAf5mw/edit>
 
 ## 仓库 · Repositories
 
