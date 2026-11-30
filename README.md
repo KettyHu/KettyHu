@@ -21,9 +21,9 @@ GZFLS AP&AL · President, EBC (EcoBioChem Alliance).
 
 ## 2026 招新海报 · Recruitment poster
 
-五页版：原招新页 + SciPop + EBC + ANSAPRA + 三项目总览。1080 × 1920，蓝色拼贴风格，可直接在 Canva 继续改。
+五页版：封面 + SciPop + EBC + ANSAPRA + 三项目总览。1080 × 1920，蓝色拼贴风格。项目页的标题、正文、步骤卡、二维码都是 Canva 原生文本和形状，可以直接改字、换色、单独移动。
 
-- 在 Canva 打开或编辑：<https://www.canva.cn/design/DAHVwAOZSws/cAlHL2-ZkxgSTVyPT99HMA/edit>
+- 在 Canva 打开或编辑：<https://www.canva.cn/design/DAHcYXNc55k/2yCyeUsmuIGaMZKuJAf5mw/edit>
 
 ## 仓库 · Repositories
 
