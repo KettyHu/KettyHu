@@ -5,7 +5,7 @@
   &nbsp;&nbsp;
   <img src="https://kettyhu.github.io/SciPop/assets/ebc-logo.png" width="76" alt="EBC">
   &nbsp;&nbsp;
-  <a href="https://kettyhu.github.io/ANSAPRA/"><img src="assets/ansapra-bee.png" width="72" alt="ANSAPRA"></a>
+  <a href="https://kettyhu.github.io/ANSAPRA/"><img src="assets/ansapra-bee.png" width="80" style="vertical-align:middle" alt="ANSAPRA"></a>
 </p>
 
 广州外国语学校 AP&AL · EBC 生化社（EcoBioChem Alliance）社长。  
